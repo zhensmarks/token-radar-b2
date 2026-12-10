@@ -1,0 +1,3399 @@
+{
+ "generated_at": "2026-11-14",
+ "model": "implied_value_usd = tvl_usd x multiple, multiple starts at the 0.25x floor and rises with how long the protocol has run with no token (up to 3x at 7 years), with 7-day TVL growth (up to 2x at +200%) and with chain count (up to 1.3x at 5 chains). Only protocols whose DefiLlama record carries no token (no gecko_id and no symbol) are ranked; the snapshot watchlist is the floor, never the ceiling.",
+ "total_tvl_usd": 131054597021,
+ "total_implied_usd": 4630339797,
+ "protocol_count": 120,
+ "watchlist_count": 40,
+ "rows": [
+  {
+   "slug": "steakhouse-financial",
+   "name": "Steakhouse Financial",
+   "rank": 1,
+   "implied_value_usd": 903538463,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Base, Ethereum, Robinhood Chain and 8 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use risk curators directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "Steakhouse Financial is on the no-token watchlist at $2.75B TVL and has run about 18 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Base, Ethereum, Robinhood Chain."
+   ],
+   "tvl_usd": 2753981495,
+   "multiple": 0.328,
+   "category": "Risk Curators",
+   "chains": [
+    "Base",
+    "Ethereum",
+    "Robinhood Chain",
+    "Arbitrum",
+    "Solana",
+    "Monad",
+    "Arc",
+    "Katana",
+    "Polygon",
+    "Unichain",
+    "Corn"
+   ],
+   "watchlist": true,
+   "age_days": 543,
+   "change_7d": -2.1935,
+   "has_token": false
+  },
+  {
+   "slug": "veda",
+   "name": "Veda",
+   "rank": 2,
+   "implied_value_usd": 538689957,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ink, Ethereum, Optimism and 10 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use onchain capital allocator directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "Veda is on the no-token watchlist at $1.56B TVL and has run about 21 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ink, Ethereum, Optimism."
+   ],
+   "tvl_usd": 1563415482,
+   "multiple": 0.345,
+   "category": "Onchain Capital Allocator",
+   "chains": [
+    "Ink",
+    "Ethereum",
+    "Optimism",
+    "Monad",
+    "Plasma",
+    "Hyperliquid L1",
+    "Arbitrum",
+    "Base",
+    "Berachain",
+    "Sonic",
+    "Binance",
+    "BOB",
+    "Scroll"
+   ],
+   "watchlist": true,
+   "age_days": 632,
+   "change_7d": -8.2898,
+   "has_token": false
+  },
+  {
+   "slug": "gauntlet",
+   "name": "Gauntlet",
+   "rank": 3,
+   "implied_value_usd": 538125592,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Base, Binance, Ethereum and 11 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use risk curators directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "Gauntlet is on the no-token watchlist at $1.58B TVL and has run about 18 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Base, Binance, Ethereum."
+   ],
+   "tvl_usd": 1577685462,
+   "multiple": 0.341,
+   "category": "Risk Curators",
+   "chains": [
+    "Base",
+    "Binance",
+    "Ethereum",
+    "Arbitrum",
+    "Stable",
+    "Morph",
+    "Solana",
+    "Hyperliquid L1",
+    "Polygon",
+    "Optimism",
+    "Unichain",
+    "Katana",
+    "Arc",
+    "Tempo"
+   ],
+   "watchlist": true,
+   "age_days": 543,
+   "change_7d": 5.645,
+   "has_token": false
+  },
+  {
+   "slug": "usdd",
+   "name": "USDD",
+   "rank": 4,
+   "implied_value_usd": 333465034,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Tron and Ethereum and Binance through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use cdp directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "USDD is on the no-token watchlist at $1.06B TVL and has run about 20 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Tron."
+   ],
+   "tvl_usd": 1055793606,
+   "multiple": 0.316,
+   "category": "CDP",
+   "chains": [
+    "Tron",
+    "Ethereum",
+    "Binance"
+   ],
+   "watchlist": true,
+   "age_days": 611,
+   "change_7d": -2.8062,
+   "has_token": false
+  },
+  {
+   "slug": "upshift",
+   "name": "Upshift",
+   "rank": 5,
+   "implied_value_usd": 199491708,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum, Stellar, Flare and 12 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use onchain capital allocator directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "Upshift is on the no-token watchlist at $499.1M TVL and has run about 24 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum, Stellar, Flare."
+   ],
+   "tvl_usd": 499083733,
+   "multiple": 0.4,
+   "category": "Onchain Capital Allocator",
+   "chains": [
+    "Ethereum",
+    "Stellar",
+    "Flare",
+    "Monad",
+    "Hyperliquid L1",
+    "Avalanche",
+    "Solana",
+    "Fluent",
+    "Base",
+    "Citrea",
+    "Sui",
+    "Plasma",
+    "Binance",
+    "Mezo",
+    "Ink"
+   ],
+   "watchlist": true,
+   "age_days": 710,
+   "change_7d": 8.3117,
+   "has_token": false
+  },
+  {
+   "slug": "symbiotic",
+   "name": "Symbiotic",
+   "rank": 6,
+   "implied_value_usd": 85350163,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use collateral markets directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 12.0% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "Symbiotic is on the no-token watchlist at $253.9M TVL and has run about 30 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum."
+   ],
+   "tvl_usd": 253923299,
+   "multiple": 0.336,
+   "category": "Collateral Markets",
+   "chains": [
+    "Ethereum"
+   ],
+   "watchlist": true,
+   "age_days": 886,
+   "change_7d": -12.0318,
+   "has_token": false
+  },
+  {
+   "slug": "opentrade",
+   "name": "OpenTrade",
+   "rank": 7,
+   "implied_value_usd": 83299061,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Avalanche and Ethereum and Plume Mainnet through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use rwa directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "OpenTrade is on the no-token watchlist at $241.5M TVL and has run about 24 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Avalanche."
+   ],
+   "tvl_usd": 241501527,
+   "multiple": 0.345,
+   "category": "RWA",
+   "chains": [
+    "Avalanche",
+    "Ethereum",
+    "Plume Mainnet"
+   ],
+   "watchlist": true,
+   "age_days": 708,
+   "change_7d": -1.642,
+   "has_token": false
+  },
+  {
+   "slug": "plume-vaults",
+   "name": "Plume Vaults",
+   "rank": 8,
+   "implied_value_usd": 82462171,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum, Plume Mainnet, Solana and 2 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use rwa directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "Plume Vaults is on the no-token watchlist at $211.5M TVL and has run about 25 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum, Plume Mainnet, Solana."
+   ],
+   "tvl_usd": 211537977,
+   "multiple": 0.39,
+   "category": "RWA",
+   "chains": [
+    "Ethereum",
+    "Plume Mainnet",
+    "Solana",
+    "Binance",
+    "Avalanche"
+   ],
+   "watchlist": true,
+   "age_days": 749,
+   "change_7d": -3.081,
+   "has_token": false
+  },
+  {
+   "slug": "onre",
+   "name": "OnRe",
+   "rank": 9,
+   "implied_value_usd": 79272880,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Solana through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use rwa directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "OnRe is on the no-token watchlist at $308.9M TVL and has run about 16 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Solana."
+   ],
+   "tvl_usd": 308882355,
+   "multiple": 0.257,
+   "category": "RWA",
+   "chains": [
+    "Solana"
+   ],
+   "watchlist": true,
+   "age_days": 488,
+   "change_7d": 0.1082,
+   "has_token": false
+  },
+  {
+   "slug": "nonce-capital",
+   "name": "Nonce Capital",
+   "rank": 10,
+   "implied_value_usd": 74332957,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum and Optimism through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use risk curators directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "Nonce Capital is on the no-token watchlist at $513.8M TVL and has run about 2 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum."
+   ],
+   "tvl_usd": 513783671,
+   "multiple": 0.145,
+   "category": "Risk Curators",
+   "chains": [
+    "Ethereum",
+    "Optimism"
+   ],
+   "watchlist": true,
+   "age_days": 45,
+   "change_7d": -9.7377,
+   "has_token": false
+  },
+  {
+   "slug": "hyperithm",
+   "name": "Hyperithm",
+   "rank": 11,
+   "implied_value_usd": 71914207,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Monad, Ethereum, Arbitrum and 7 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use risk curators directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "Hyperithm is on the no-token watchlist at $221.6M TVL and has run about 18 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Monad, Ethereum, Arbitrum."
+   ],
+   "tvl_usd": 221638535,
+   "multiple": 0.324,
+   "category": "Risk Curators",
+   "chains": [
+    "Monad",
+    "Ethereum",
+    "Arbitrum",
+    "Plasma",
+    "Solana",
+    "Hyperliquid L1",
+    "Katana",
+    "Stable",
+    "XRPL EVM",
+    "Binance"
+   ],
+   "watchlist": true,
+   "age_days": 543,
+   "change_7d": -4.375,
+   "has_token": false
+  },
+  {
+   "slug": "hive-protocol",
+   "name": "Hive Protocol",
+   "rank": 12,
+   "implied_value_usd": 69341519,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to BSquared through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use chain directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 10.2% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "Hive Protocol is on the no-token watchlist at $198.8M TVL and has run about 31 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on BSquared."
+   ],
+   "tvl_usd": 198776765,
+   "multiple": 0.349,
+   "category": "Chain",
+   "chains": [
+    "BSquared"
+   ],
+   "watchlist": true,
+   "age_days": 925,
+   "change_7d": -10.181,
+   "has_token": false
+  },
+  {
+   "slug": "rockawayx",
+   "name": "RockawayX",
+   "rank": 13,
+   "implied_value_usd": 67896680,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum, Solana, Pharos and 7 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use risk curators directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "RockawayX is on the no-token watchlist at $292.5M TVL and has run about 8 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum, Solana, Pharos."
+   ],
+   "tvl_usd": 292506628,
+   "multiple": 0.232,
+   "category": "Risk Curators",
+   "chains": [
+    "Ethereum",
+    "Solana",
+    "Pharos",
+    "Monad",
+    "Sei",
+    "Base",
+    "Binance",
+    "Citrea",
+    "Etherlink",
+    "Plume Mainnet"
+   ],
+   "watchlist": true,
+   "age_days": 233,
+   "change_7d": -2.5459,
+   "has_token": false
+  },
+  {
+   "slug": "k3-capital",
+   "name": "K3 Capital",
+   "rank": 14,
+   "implied_value_usd": 65835500,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Monad, Ethereum, Optimism and 6 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use risk curators directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "K3 Capital is on the no-token watchlist at $207.7M TVL and has run about 18 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Monad, Ethereum, Optimism."
+   ],
+   "tvl_usd": 207711162,
+   "multiple": 0.317,
+   "category": "Risk Curators",
+   "chains": [
+    "Monad",
+    "Ethereum",
+    "Optimism",
+    "Hyperliquid L1",
+    "Plasma",
+    "Arbitrum",
+    "Binance",
+    "Unichain",
+    "Avalanche"
+   ],
+   "watchlist": true,
+   "age_days": 543,
+   "change_7d": -8.9024,
+   "has_token": false
+  },
+  {
+   "slug": "lagoon",
+   "name": "Lagoon",
+   "rank": 15,
+   "implied_value_usd": 56212540,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum, Arbitrum, Base and 20 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use onchain capital allocator directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "Lagoon is on the no-token watchlist at $151.3M TVL and has run about 23 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum, Arbitrum, Base."
+   ],
+   "tvl_usd": 151263522,
+   "multiple": 0.372,
+   "category": "Onchain Capital Allocator",
+   "chains": [
+    "Ethereum",
+    "Arbitrum",
+    "Base",
+    "Binance",
+    "Avalanche",
+    "Plasma",
+    "Hyperliquid L1",
+    "TAC",
+    "Hemi",
+    "Linea",
+    "Rayls",
+    "Monad",
+    "Robinhood Chain",
+    "Optimism",
+    "Katana",
+    "Sonic",
+    "Mantle",
+    "Arc",
+    "Berachain",
+    "Flare",
+    "Polygon",
+    "Unichain",
+    "World Chain"
+   ],
+   "watchlist": true,
+   "age_days": 691,
+   "change_7d": -3.2955,
+   "has_token": false
+  },
+  {
+   "slug": "lofty",
+   "name": "Lofty",
+   "rank": 16,
+   "implied_value_usd": 53575681,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Algorand through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use rwa directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "Lofty is on the no-token watchlist at $101.1M TVL and has run about 52 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Algorand."
+   ],
+   "tvl_usd": 101135900,
+   "multiple": 0.53,
+   "category": "RWA",
+   "chains": [
+    "Algorand"
+   ],
+   "watchlist": true,
+   "age_days": 1563,
+   "change_7d": 0.025,
+   "has_token": false
+  },
+  {
+   "slug": "bittensor-dtao",
+   "name": "Bittensor dTAO",
+   "rank": 17,
+   "implied_value_usd": 53364885,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Bittensor through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the DEX directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "Bittensor dTAO is on the no-token watchlist at $376.0M TVL and has run about 2 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Bittensor."
+   ],
+   "tvl_usd": 376026255,
+   "multiple": 0.142,
+   "category": "Dexs",
+   "chains": [
+    "Bittensor"
+   ],
+   "watchlist": true,
+   "age_days": 56,
+   "change_7d": -6.5592,
+   "has_token": false
+  },
+  {
+   "slug": "b14g",
+   "name": "b14g",
+   "rank": 18,
+   "implied_value_usd": 51272078,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Bitcoin and CORE and Babylon Genesis through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use restaking directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 28.5% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "b14g is on the no-token watchlist at $173.9M TVL and has run about 23 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Bitcoin."
+   ],
+   "tvl_usd": 173941404,
+   "multiple": 0.295,
+   "category": "Restaking",
+   "chains": [
+    "Bitcoin",
+    "CORE",
+    "Babylon Genesis"
+   ],
+   "watchlist": true,
+   "age_days": 694,
+   "change_7d": -28.5327,
+   "has_token": false
+  },
+  {
+   "slug": "clearstar",
+   "name": "Clearstar",
+   "rank": 19,
+   "implied_value_usd": 50955613,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Flare, Base, Ethereum and 8 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use risk curators directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 10.1% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "Clearstar is on the no-token watchlist at $161.8M TVL and has run about 18 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Flare, Base, Ethereum."
+   ],
+   "tvl_usd": 161773491,
+   "multiple": 0.315,
+   "category": "Risk Curators",
+   "chains": [
+    "Flare",
+    "Base",
+    "Ethereum",
+    "Monad",
+    "Hyperliquid L1",
+    "Starknet",
+    "Katana",
+    "Arbitrum",
+    "Hemi",
+    "Unichain",
+    "Polygon"
+   ],
+   "watchlist": true,
+   "age_days": 543,
+   "change_7d": -10.0936,
+   "has_token": false
+  },
+  {
+   "slug": "lightning-network",
+   "name": "Lightning Network",
+   "rank": 20,
+   "implied_value_usd": 46584363,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Bitcoin through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use payments directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 10.1% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "Lightning Network is on the no-token watchlist at $217.9M TVL and has run about 12 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Bitcoin."
+   ],
+   "tvl_usd": 217862346,
+   "multiple": 0.214,
+   "category": "Payments",
+   "chains": [
+    "Bitcoin"
+   ],
+   "watchlist": true,
+   "age_days": null,
+   "change_7d": -10.1445,
+   "has_token": false
+  },
+  {
+   "slug": "r25",
+   "name": "R25",
+   "rank": 21,
+   "implied_value_usd": 38396391,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Pharos and Sui through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use rwa directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "R25 is on the no-token watchlist at $198.2M TVL and has run about 7 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Pharos."
+   ],
+   "tvl_usd": 198206607,
+   "multiple": 0.194,
+   "category": "RWA",
+   "chains": [
+    "Pharos",
+    "Sui"
+   ],
+   "watchlist": true,
+   "age_days": 199,
+   "change_7d": 0.2987,
+   "has_token": false
+  },
+  {
+   "slug": "saturn",
+   "name": "Saturn",
+   "rank": 22,
+   "implied_value_usd": 32200023,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum and Monad and Binance through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use stablecoin wrapper directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "Saturn is on the no-token watchlist at $154.3M TVL and has run about 7 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum."
+   ],
+   "tvl_usd": 154313682,
+   "multiple": 0.209,
+   "category": "Stablecoin Wrapper",
+   "chains": [
+    "Ethereum",
+    "Monad",
+    "Binance"
+   ],
+   "watchlist": true,
+   "age_days": 219,
+   "change_7d": -0.7486,
+   "has_token": false
+  },
+  {
+   "slug": "curvance",
+   "name": "Curvance",
+   "rank": 23,
+   "implied_value_usd": 30363829,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Monad through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the lending market directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "Curvance is on the no-token watchlist at $136.3M TVL and has run about 12 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Monad."
+   ],
+   "tvl_usd": 136345059,
+   "multiple": 0.223,
+   "category": "Lending",
+   "chains": [
+    "Monad"
+   ],
+   "watchlist": true,
+   "age_days": 352,
+   "change_7d": 0.6775,
+   "has_token": false
+  },
+  {
+   "slug": "galaxy-curation",
+   "name": "Galaxy Curation",
+   "rank": 24,
+   "implied_value_usd": 27125392,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Arc and Ethereum and Base through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use risk curators directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL grew 11.2% over the last 7 days, so deposit while incentives are still early; expect yields to compress as TVL climbs, so review the position weekly.",
+    "Galaxy Curation is on the no-token watchlist at $130.0M TVL and has run about 6 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Arc."
+   ],
+   "tvl_usd": 129994276,
+   "multiple": 0.209,
+   "category": "Risk Curators",
+   "chains": [
+    "Arc",
+    "Ethereum",
+    "Base"
+   ],
+   "watchlist": true,
+   "age_days": 177,
+   "change_7d": 11.2334,
+   "has_token": false
+  },
+  {
+   "slug": "doppler-finance",
+   "name": "Doppler Finance",
+   "rank": 25,
+   "implied_value_usd": 26945065,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ripple and Ethereum through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use cedefi directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 14.5% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "Doppler Finance is on the no-token watchlist at $93.3M TVL and has run about 21 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ripple."
+   ],
+   "tvl_usd": 93316487,
+   "multiple": 0.289,
+   "category": "CeDeFi",
+   "chains": [
+    "Ripple",
+    "Ethereum"
+   ],
+   "watchlist": true,
+   "age_days": 638,
+   "change_7d": -14.4873,
+   "has_token": false
+  },
+  {
+   "slug": "ember",
+   "name": "Ember",
+   "rank": 26,
+   "implied_value_usd": 25703520,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum, Sui, Base and 3 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use rwa directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "Ember is on the no-token watchlist at $90.0M TVL and has run about 14 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum, Sui, Base."
+   ],
+   "tvl_usd": 90012351,
+   "multiple": 0.286,
+   "category": "RWA",
+   "chains": [
+    "Ethereum",
+    "Sui",
+    "Base",
+    "Pharos",
+    "Monad",
+    "Arbitrum"
+   ],
+   "watchlist": true,
+   "age_days": 423,
+   "change_7d": -5.9593,
+   "has_token": false
+  },
+  {
+   "slug": "tydro",
+   "name": "Tydro",
+   "rank": 27,
+   "implied_value_usd": 25260907,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ink through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the lending market directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "Tydro is on the no-token watchlist at $111.3M TVL and has run about 13 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ink."
+   ],
+   "tvl_usd": 111314194,
+   "multiple": 0.227,
+   "category": "Lending",
+   "chains": [
+    "Ink"
+   ],
+   "watchlist": true,
+   "age_days": 394,
+   "change_7d": -4.8885,
+   "has_token": false
+  },
+  {
+   "slug": "infinifi",
+   "name": "infiniFi",
+   "rank": 28,
+   "implied_value_usd": 20786586,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum and Monad and Base through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the yield vaults directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "infiniFi is on the no-token watchlist at $70.7M TVL and has run about 18 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum."
+   ],
+   "tvl_usd": 70716524,
+   "multiple": 0.294,
+   "category": "Yield",
+   "chains": [
+    "Ethereum",
+    "Monad",
+    "Base"
+   ],
+   "watchlist": true,
+   "age_days": 535,
+   "change_7d": -3.2771,
+   "has_token": false
+  },
+  {
+   "slug": "armitage-by-wintermute",
+   "name": "Armitage by Wintermute",
+   "rank": 29,
+   "implied_value_usd": 18922396,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use risk curators directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "Armitage by Wintermute is on the no-token watchlist at $103.5M TVL and has run about 6 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum."
+   ],
+   "tvl_usd": 103480212,
+   "multiple": 0.183,
+   "category": "Risk Curators",
+   "chains": [
+    "Ethereum"
+   ],
+   "watchlist": true,
+   "age_days": 178,
+   "change_7d": 5.7711,
+   "has_token": false
+  },
+  {
+   "slug": "reti-pooling",
+   "name": "Reti Pooling",
+   "rank": 30,
+   "implied_value_usd": 18527725,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Algorand through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use staking pool directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 10.7% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "Reti Pooling is on the no-token watchlist at $65.3M TVL and has run about 22 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Algorand."
+   ],
+   "tvl_usd": 65254391,
+   "multiple": 0.284,
+   "category": "Staking Pool",
+   "chains": [
+    "Algorand"
+   ],
+   "watchlist": true,
+   "age_days": 659,
+   "change_7d": -10.6865,
+   "has_token": false
+  },
+  {
+   "slug": "noble",
+   "name": "Noble",
+   "rank": 31,
+   "implied_value_usd": 18215516,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Noble through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use chain directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "Noble is on the no-token watchlist at $83.0M TVL and has run about 12 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Noble."
+   ],
+   "tvl_usd": 83040073,
+   "multiple": 0.219,
+   "category": "Chain",
+   "chains": [
+    "Noble"
+   ],
+   "watchlist": true,
+   "age_days": null,
+   "change_7d": -5.2314,
+   "has_token": false
+  },
+  {
+   "slug": "valos",
+   "name": "Valos",
+   "rank": 32,
+   "implied_value_usd": 17154078,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Monad through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use rwa directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "Valos is on the no-token watchlist at $106.3M TVL and has run about 4 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Monad."
+   ],
+   "tvl_usd": 106328133,
+   "multiple": 0.161,
+   "category": "RWA",
+   "chains": [
+    "Monad"
+   ],
+   "watchlist": true,
+   "age_days": 113,
+   "change_7d": 0.1453,
+   "has_token": false
+  },
+  {
+   "slug": "tulipa-capital",
+   "name": "Tulipa Capital",
+   "rank": 33,
+   "implied_value_usd": 16570962,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum, Base, Berachain and 5 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use risk curators directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "Tulipa Capital is on the no-token watchlist at $52.4M TVL and has run about 18 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum, Base, Berachain."
+   ],
+   "tvl_usd": 52404471,
+   "multiple": 0.316,
+   "category": "Risk Curators",
+   "chains": [
+    "Ethereum",
+    "Base",
+    "Berachain",
+    "Avalanche",
+    "BOB",
+    "Binance",
+    "Monad",
+    "TAC"
+   ],
+   "watchlist": true,
+   "age_days": 543,
+   "change_7d": -9.3511,
+   "has_token": false
+  },
+  {
+   "slug": "gami-labs",
+   "name": "Gami Labs",
+   "rank": 34,
+   "implied_value_usd": 14192031,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Stellar, Ethereum, Base and 4 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use risk curators directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "Gami Labs is on the no-token watchlist at $63.1M TVL and has run about 6 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Stellar, Ethereum, Base."
+   ],
+   "tvl_usd": 63109489,
+   "multiple": 0.225,
+   "category": "Risk Curators",
+   "chains": [
+    "Stellar",
+    "Ethereum",
+    "Base",
+    "Flare",
+    "Avalanche",
+    "Robinhood Chain",
+    "Hemi"
+   ],
+   "watchlist": true,
+   "age_days": 169,
+   "change_7d": 9.0271,
+   "has_token": false
+  },
+  {
+   "slug": "yuzu-money",
+   "name": "Yuzu Money",
+   "rank": 35,
+   "implied_value_usd": 13729182,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Plasma and Monad and Ethereum through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the yield vaults directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "Yuzu Money is on the no-token watchlist at $57.3M TVL and has run about 12 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Plasma."
+   ],
+   "tvl_usd": 57346091,
+   "multiple": 0.239,
+   "category": "Yield",
+   "chains": [
+    "Plasma",
+    "Monad",
+    "Ethereum"
+   ],
+   "watchlist": true,
+   "age_days": 365,
+   "change_7d": -9.0455,
+   "has_token": false
+  },
+  {
+   "slug": "tori-finance",
+   "name": "Tori Finance",
+   "rank": 36,
+   "implied_value_usd": 13369686,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use basis trading directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "Tori Finance is on the no-token watchlist at $77.4M TVL and has run about 5 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum."
+   ],
+   "tvl_usd": 77392441,
+   "multiple": 0.173,
+   "category": "Basis Trading",
+   "chains": [
+    "Ethereum"
+   ],
+   "watchlist": true,
+   "age_days": 143,
+   "change_7d": 4.6366,
+   "has_token": false
+  },
+  {
+   "slug": "keyrock",
+   "name": "Keyrock",
+   "rank": 37,
+   "implied_value_usd": 13218491,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Arc and Ethereum through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use risk curators directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "Keyrock is on the no-token watchlist at $83.1M TVL and has run about 2 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Arc."
+   ],
+   "tvl_usd": 83070632,
+   "multiple": 0.159,
+   "category": "Risk Curators",
+   "chains": [
+    "Arc",
+    "Ethereum"
+   ],
+   "watchlist": true,
+   "age_days": 73,
+   "change_7d": -0.5971,
+   "has_token": false
+  },
+  {
+   "slug": "axis",
+   "name": "Axis",
+   "rank": 38,
+   "implied_value_usd": 10953399,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use basis trading directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "Axis is on the no-token watchlist at $70.1M TVL and has run about 3 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum."
+   ],
+   "tvl_usd": 70145354,
+   "multiple": 0.156,
+   "category": "Basis Trading",
+   "chains": [
+    "Ethereum"
+   ],
+   "watchlist": true,
+   "age_days": 86,
+   "change_7d": 2.3316,
+   "has_token": false
+  },
+  {
+   "slug": "firelight",
+   "name": "Firelight",
+   "rank": 39,
+   "implied_value_usd": 10414852,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Flare through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use insurance directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 14.4% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "Firelight is on the no-token watchlist at $51.3M TVL and has run about 11 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Flare."
+   ],
+   "tvl_usd": 51272081,
+   "multiple": 0.203,
+   "category": "Insurance",
+   "chains": [
+    "Flare"
+   ],
+   "watchlist": true,
+   "age_days": 340,
+   "change_7d": -14.4069,
+   "has_token": false
+  },
+  {
+   "slug": "mezo-earn",
+   "name": "Mezo Earn",
+   "rank": 40,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Mezo through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use governance incentives directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 12.2% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "Mezo Earn is on the no-token watchlist at $53.6M TVL and has run about 6 months with no token recorded, so track its docs and Discord weekly for a launch announcement.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Mezo."
+   ],
+   "tvl_usd": 53638061,
+   "multiple": 0.169,
+   "category": "Governance Incentives",
+   "chains": [
+    "Mezo"
+   ],
+   "watchlist": true,
+   "age_days": 186,
+   "change_7d": -12.2175,
+   "has_token": false
+  },
+  {
+   "slug": "bybit",
+   "name": "Bybit",
+   "rank": 41,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Bitcoin, Ethereum, Tron and 38 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use cex directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Bitcoin, Ethereum, Tron."
+   ],
+   "tvl_usd": 13824458555,
+   "multiple": 0.597,
+   "category": "CEX",
+   "chains": [
+    "Bitcoin",
+    "Ethereum",
+    "Tron",
+    "Solana",
+    "Ripple",
+    "Binance",
+    "Mantle",
+    "Hyperliquid L1",
+    "Doge",
+    "Base",
+    "Arbitrum",
+    "Avalanche",
+    "Optimism",
+    "Aptos",
+    "Litecoin",
+    "TON",
+    "Polygon",
+    "Monad",
+    "Polkadot",
+    "Sui",
+    "Starknet",
+    "Linea",
+    "Hedera",
+    "Plasma",
+    "zkSync Era",
+    "Cosmos",
+    "Sei",
+    "Sonic",
+    "Celo",
+    "Cardano",
+    "dYdX",
+    "Stable",
+    "EOS",
+    "Manta",
+    "Klaytn",
+    "Berachain",
+    "Scroll",
+    "Taiko",
+    "Kava",
+    "Fantom",
+    "Arbitrum Nova"
+   ],
+   "watchlist": false,
+   "age_days": 1459,
+   "change_7d": -6.4516,
+   "has_token": false
+  },
+  {
+   "slug": "bitfinex",
+   "name": "Bitfinex",
+   "rank": 42,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Bitcoin, Ethereum, Tron and 17 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use cex directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 12.8% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Bitcoin, Ethereum, Tron."
+   ],
+   "tvl_usd": 12570924793,
+   "multiple": 0.579,
+   "category": "CEX",
+   "chains": [
+    "Bitcoin",
+    "Ethereum",
+    "Tron",
+    "Solana",
+    "Avalanche",
+    "Litecoin",
+    "Near",
+    "Tezos",
+    "Polkadot",
+    "Polygon",
+    "Algorand",
+    "EOS",
+    "Cosmos",
+    "Aptos",
+    "Elrond",
+    "Cardano",
+    "EthereumClassic",
+    "Fantom",
+    "Zilliqa",
+    "Doge"
+   ],
+   "watchlist": false,
+   "age_days": 1464,
+   "change_7d": -12.8026,
+   "has_token": false
+  },
+  {
+   "slug": "binance-staked-eth",
+   "name": "Binance staked ETH",
+   "rank": 43,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum and Binance through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the liquidity layer directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 14.3% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum."
+   ],
+   "tvl_usd": 7448338841,
+   "multiple": 0.453,
+   "category": "Liquid Staking",
+   "chains": [
+    "Ethereum",
+    "Binance"
+   ],
+   "watchlist": false,
+   "age_days": 1295,
+   "change_7d": -14.3133,
+   "has_token": false
+  },
+  {
+   "slug": "bitget",
+   "name": "Bitget",
+   "rank": 44,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Bitcoin, Solana, Ethereum and 82 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use cex directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Bitcoin, Solana, Ethereum."
+   ],
+   "tvl_usd": 5514291040,
+   "multiple": 0.588,
+   "category": "CEX",
+   "chains": [
+    "Bitcoin",
+    "Solana",
+    "Ethereum",
+    "Binance",
+    "Tron",
+    "Ripple",
+    "Arbitrum",
+    "Hyperliquid L1",
+    "Base",
+    "Plasma",
+    "Optimism",
+    "Polygon",
+    "Robinhood Chain",
+    "TON",
+    "Doge",
+    "Zcash",
+    "Avalanche",
+    "Near",
+    "Bittensor",
+    "Aptos",
+    "Cardano",
+    "Pi Network",
+    "Morph",
+    "Kaspa",
+    "Litecoin",
+    "Stellar",
+    "Hedera",
+    "Polkadot",
+    "Injective",
+    "Sui",
+    "Arc",
+    "Sei",
+    "Scroll",
+    "Filecoin",
+    "ICP",
+    "Monad",
+    "Starknet",
+    "XDC",
+    "BSV Blockchain",
+    "Algorand",
+    "Canton",
+    "Arweave",
+    "Celestia",
+    "Qubic",
+    "Sonic",
+    "Conflux",
+    "zkSync Era",
+    "Terra",
+    "MegaETH",
+    "Cosmos",
+    "Cronos",
+    "Stacks",
+    "Allora",
+    "Linea",
+    "Klaytn",
+    "Kava",
+    "Thorchain",
+    "EOS",
+    "Oasis",
+    "dYdX",
+    "Mina",
+    "Fetch Hub",
+    "XION",
+    "Nervos",
+    "Babylon Genesis",
+    "Alephium",
+    "Proton",
+    "World Chain",
+    "Kusama",
+    "PlatON",
+    "Metis",
+    "Elrond",
+    "Tezos",
+    "Massa",
+    "Neo3",
+    "Ontology",
+    "Astar",
+    "Orai",
+    "Mantra",
+    "Osmosis",
+    "BandChain",
+    "Fantom",
+    "Bitcoincash",
+    "Harmony",
+    "Initia"
+   ],
+   "watchlist": false,
+   "age_days": 1433,
+   "change_7d": -6.8338,
+   "has_token": false
+  },
+  {
+   "slug": "robinhood",
+   "name": "Robinhood",
+   "rank": 45,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Bitcoin, Ethereum, Polygon and 1 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use cex directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 11.2% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Bitcoin, Ethereum, Polygon."
+   ],
+   "tvl_usd": 12173647267,
+   "multiple": 0.249,
+   "category": "CEX",
+   "chains": [
+    "Bitcoin",
+    "Ethereum",
+    "Polygon",
+    "Avalanche"
+   ],
+   "watchlist": false,
+   "age_days": null,
+   "change_7d": -11.2478,
+   "has_token": false
+  },
+  {
+   "slug": "coinbase-bridge",
+   "name": "Coinbase Bridge",
+   "rank": 46,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Bitcoin, Ripple, Cardano and 2 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the bridge directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Bitcoin, Ripple, Cardano."
+   ],
+   "tvl_usd": 7230430318,
+   "multiple": 0.35,
+   "category": "Bridge",
+   "chains": [
+    "Bitcoin",
+    "Ripple",
+    "Cardano",
+    "Doge",
+    "Litecoin"
+   ],
+   "watchlist": false,
+   "age_days": 634,
+   "change_7d": -5.6616,
+   "has_token": false
+  },
+  {
+   "slug": "htx",
+   "name": "HTX",
+   "rank": 47,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Tron, Bitcoin, Ethereum and 16 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use cex directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Tron, Bitcoin, Ethereum."
+   ],
+   "tvl_usd": 3748907902,
+   "multiple": 0.603,
+   "category": "CEX",
+   "chains": [
+    "Tron",
+    "Bitcoin",
+    "Ethereum",
+    "Ripple",
+    "Doge",
+    "Solana",
+    "Cardano",
+    "Litecoin",
+    "Binance",
+    "TON",
+    "Sui",
+    "Avalanche",
+    "Arbitrum",
+    "EOS",
+    "Starknet",
+    "CORE",
+    "Optimism",
+    "Polygon",
+    "Algorand"
+   ],
+   "watchlist": false,
+   "age_days": 1462,
+   "change_7d": -4.906,
+   "has_token": false
+  },
+  {
+   "slug": "deribit",
+   "name": "Deribit",
+   "rank": 48,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Bitcoin, Ethereum, Solana and 3 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use cex directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Bitcoin, Ethereum, Solana."
+   ],
+   "tvl_usd": 3327937264,
+   "multiple": 0.591,
+   "category": "CEX",
+   "chains": [
+    "Bitcoin",
+    "Ethereum",
+    "Solana",
+    "Ripple",
+    "Binance",
+    "EthereumPoW"
+   ],
+   "watchlist": false,
+   "age_days": 1464,
+   "change_7d": -9.1285,
+   "has_token": false
+  },
+  {
+   "slug": "bitstamp",
+   "name": "Bitstamp",
+   "rank": 49,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Bitcoin, Ethereum, Ripple and 7 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use cex directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 11.0% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Bitcoin, Ethereum, Ripple."
+   ],
+   "tvl_usd": 3846685048,
+   "multiple": 0.492,
+   "category": "CEX",
+   "chains": [
+    "Bitcoin",
+    "Ethereum",
+    "Ripple",
+    "Solana",
+    "Litecoin",
+    "Cardano",
+    "Avalanche",
+    "Sui",
+    "Near",
+    "XDC"
+   ],
+   "watchlist": false,
+   "age_days": 1150,
+   "change_7d": -10.9688,
+   "has_token": false
+  },
+  {
+   "slug": "wbtc",
+   "name": "WBTC",
+   "rank": 50,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Bitcoin through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the bridge directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 10.5% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Bitcoin."
+   ],
+   "tvl_usd": 7908800359,
+   "multiple": 0.213,
+   "category": "Bridge",
+   "chains": [
+    "Bitcoin"
+   ],
+   "watchlist": false,
+   "age_days": null,
+   "change_7d": -10.5215,
+   "has_token": false
+  },
+  {
+   "slug": "binance-bitcoin",
+   "name": "Binance Bitcoin",
+   "rank": 51,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Bitcoin through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the bridge directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 10.2% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Bitcoin."
+   ],
+   "tvl_usd": 4658084203,
+   "multiple": 0.322,
+   "category": "Bridge",
+   "chains": [
+    "Bitcoin"
+   ],
+   "watchlist": false,
+   "age_days": 814,
+   "change_7d": -10.1725,
+   "has_token": false
+  },
+  {
+   "slug": "kucoin",
+   "name": "KuCoin",
+   "rank": 52,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum, Bitcoin, Solana and 20 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use cex directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum, Bitcoin, Solana."
+   ],
+   "tvl_usd": 2385373011,
+   "multiple": 0.596,
+   "category": "CEX",
+   "chains": [
+    "Ethereum",
+    "Bitcoin",
+    "Solana",
+    "Tron",
+    "Binance",
+    "Ripple",
+    "Arbitrum",
+    "Near",
+    "Doge",
+    "Avalanche",
+    "Cardano",
+    "Sui",
+    "Base",
+    "Optimism",
+    "TON",
+    "Aptos",
+    "EOS",
+    "Kava",
+    "Algorand",
+    "Starknet",
+    "Polkadot",
+    "Polygon",
+    "Kucoin"
+   ],
+   "watchlist": false,
+   "age_days": 1464,
+   "change_7d": -7.4682,
+   "has_token": false
+  },
+  {
+   "slug": "gemini",
+   "name": "Gemini",
+   "rank": 53,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Bitcoin and Ethereum through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use cex directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Bitcoin."
+   ],
+   "tvl_usd": 4508154485,
+   "multiple": 0.256,
+   "category": "CEX",
+   "chains": [
+    "Bitcoin",
+    "Ethereum"
+   ],
+   "watchlist": false,
+   "age_days": 478,
+   "change_7d": -9.4072,
+   "has_token": false
+  },
+  {
+   "slug": "crypto-com",
+   "name": "Crypto-com",
+   "rank": 54,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Bitcoin, Ethereum, Polygon and 5 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use cex directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 17.8% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Bitcoin, Ethereum, Polygon."
+   ],
+   "tvl_usd": 1920527301,
+   "multiple": 0.564,
+   "category": "CEX",
+   "chains": [
+    "Bitcoin",
+    "Ethereum",
+    "Polygon",
+    "Binance",
+    "Avalanche",
+    "Arbitrum",
+    "Optimism",
+    "Fantom"
+   ],
+   "watchlist": false,
+   "age_days": 1464,
+   "change_7d": -17.8437,
+   "has_token": false
+  },
+  {
+   "slug": "usdt0",
+   "name": "USDT0",
+   "rank": 55,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the bridge directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum."
+   ],
+   "tvl_usd": 3571588038,
+   "multiple": 0.297,
+   "category": "Bridge",
+   "chains": [
+    "Ethereum"
+   ],
+   "watchlist": false,
+   "age_days": 611,
+   "change_7d": 6.3694,
+   "has_token": false
+  },
+  {
+   "slug": "sentora-curator",
+   "name": "Sentora Curator",
+   "rank": 56,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum, Ink, Solana and 1 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use risk curators directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum, Ink, Solana."
+   ],
+   "tvl_usd": 2757585593,
+   "multiple": 0.279,
+   "category": "Risk Curators",
+   "chains": [
+    "Ethereum",
+    "Ink",
+    "Solana",
+    "Tempo"
+   ],
+   "watchlist": false,
+   "age_days": 407,
+   "change_7d": 2.3672,
+   "has_token": false
+  },
+  {
+   "slug": "base-bridge",
+   "name": "Base Bridge",
+   "rank": 57,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the bridge directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum."
+   ],
+   "tvl_usd": 2739183449,
+   "multiple": 0.219,
+   "category": "Canonical Bridge",
+   "chains": [
+    "Ethereum"
+   ],
+   "watchlist": false,
+   "age_days": null,
+   "change_7d": -5.6082,
+   "has_token": false
+  },
+  {
+   "slug": "hashkey-exchange",
+   "name": "HashKey Exchange",
+   "rank": 58,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Bitcoin, Ethereum, Solana and 10 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use cex directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 11.3% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Bitcoin, Ethereum, Solana."
+   ],
+   "tvl_usd": 1304101212,
+   "multiple": 0.411,
+   "category": "CEX",
+   "chains": [
+    "Bitcoin",
+    "Ethereum",
+    "Solana",
+    "Tron",
+    "Doge",
+    "Aptos",
+    "Avalanche",
+    "TON",
+    "Litecoin",
+    "Arbitrum",
+    "Optimism",
+    "Polkadot",
+    "Polygon"
+   ],
+   "watchlist": false,
+   "age_days": 877,
+   "change_7d": -11.3296,
+   "has_token": false
+  },
+  {
+   "slug": "ccip",
+   "name": "CCIP",
+   "rank": 59,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum, Solana, Avalanche and 18 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the bridge directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum, Solana, Avalanche."
+   ],
+   "tvl_usd": 1803730474,
+   "multiple": 0.211,
+   "category": "Bridge",
+   "chains": [
+    "Ethereum",
+    "Solana",
+    "Avalanche",
+    "Base",
+    "Hyperliquid L1",
+    "Arbitrum",
+    "Ronin",
+    "Bittensor EVM",
+    "Optimism",
+    "Pharos",
+    "BOB",
+    "Binance",
+    "0G",
+    "Astar",
+    "World Chain",
+    "zkSync Era",
+    "Polygon",
+    "Linea",
+    "HashKey Chain",
+    "Sonic",
+    "Shibarium"
+   ],
+   "watchlist": false,
+   "age_days": 165,
+   "change_7d": -2.8774,
+   "has_token": false
+  },
+  {
+   "slug": "unit",
+   "name": "Unit",
+   "rank": 60,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Bitcoin, Zcash, Ethereum and 5 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the bridge directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 11.0% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Bitcoin, Zcash, Ethereum."
+   ],
+   "tvl_usd": 851821074,
+   "multiple": 0.342,
+   "category": "Bridge",
+   "chains": [
+    "Bitcoin",
+    "Zcash",
+    "Ethereum",
+    "Solana",
+    "Plasma",
+    "Monad",
+    "Base",
+    "Avalanche"
+   ],
+   "watchlist": false,
+   "age_days": 638,
+   "change_7d": -10.9726,
+   "has_token": false
+  },
+  {
+   "slug": "aster-bridge",
+   "name": "Aster Bridge",
+   "rank": 61,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Binance, Ethereum, Arbitrum and 2 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the bridge directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Binance, Ethereum, Arbitrum."
+   ],
+   "tvl_usd": 604647744,
+   "multiple": 0.441,
+   "category": "Bridge",
+   "chains": [
+    "Binance",
+    "Ethereum",
+    "Arbitrum",
+    "Solana",
+    "Scroll"
+   ],
+   "watchlist": false,
+   "age_days": 862,
+   "change_7d": 4.4617,
+   "has_token": false
+  },
+  {
+   "slug": "binance-staked-sol",
+   "name": "Binance Staked SOL",
+   "rank": 62,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Solana through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the liquidity layer directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 14.4% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Solana."
+   ],
+   "tvl_usd": 840458087,
+   "multiple": 0.31,
+   "category": "Liquid Staking",
+   "chains": [
+    "Solana"
+   ],
+   "watchlist": false,
+   "age_days": 793,
+   "change_7d": -14.4263,
+   "has_token": false
+  },
+  {
+   "slug": "korbit",
+   "name": "Korbit",
+   "rank": 63,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Bitcoin and Ethereum and Ripple through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use cex directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Bitcoin."
+   ],
+   "tvl_usd": 434884665,
+   "multiple": 0.533,
+   "category": "CEX",
+   "chains": [
+    "Bitcoin",
+    "Ethereum",
+    "Ripple"
+   ],
+   "watchlist": false,
+   "age_days": 1453,
+   "change_7d": -9.2091,
+   "has_token": false
+  },
+  {
+   "slug": "liquid-collective",
+   "name": "Liquid Collective",
+   "rank": 64,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the liquidity layer directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 10.8% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum."
+   ],
+   "tvl_usd": 545612724,
+   "multiple": 0.41,
+   "category": "Liquid Staking",
+   "chains": [
+    "Ethereum"
+   ],
+   "watchlist": false,
+   "age_days": 1186,
+   "change_7d": -10.8012,
+   "has_token": false
+  },
+  {
+   "slug": "bingx",
+   "name": "BingX",
+   "rank": 65,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Binance, Bitcoin, Solana and 5 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use cex directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Binance, Bitcoin, Solana."
+   ],
+   "tvl_usd": 508290917,
+   "multiple": 0.414,
+   "category": "CEX",
+   "chains": [
+    "Binance",
+    "Bitcoin",
+    "Solana",
+    "Ethereum",
+    "Tron",
+    "TON",
+    "Ripple",
+    "Arbitrum"
+   ],
+   "watchlist": false,
+   "age_days": 859,
+   "change_7d": -7.3244,
+   "has_token": false
+  },
+  {
+   "slug": "kraken-bitcoin",
+   "name": "Kraken Bitcoin",
+   "rank": 66,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Bitcoin through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the bridge directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 10.6% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Bitcoin."
+   ],
+   "tvl_usd": 643200998,
+   "multiple": 0.308,
+   "category": "Bridge",
+   "chains": [
+    "Bitcoin"
+   ],
+   "watchlist": false,
+   "age_days": 758,
+   "change_7d": -10.645,
+   "has_token": false
+  },
+  {
+   "slug": "polymarket-international",
+   "name": "Polymarket International",
+   "rank": 67,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Polygon through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use prediction market directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Polygon."
+   ],
+   "tvl_usd": 320193439,
+   "multiple": 0.598,
+   "category": "Prediction Market",
+   "chains": [
+    "Polygon"
+   ],
+   "watchlist": false,
+   "age_days": 1845,
+   "change_7d": -1.0817,
+   "has_token": false
+  },
+  {
+   "slug": "poloniex",
+   "name": "Poloniex",
+   "rank": 68,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum, Ripple, Polygon and 8 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use cex directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum, Ripple, Polygon."
+   ],
+   "tvl_usd": 821121567,
+   "multiple": 0.233,
+   "category": "CEX",
+   "chains": [
+    "Ethereum",
+    "Ripple",
+    "Polygon",
+    "Tron",
+    "Stellar",
+    "Solana",
+    "EthereumClassic",
+    "Arbitrum",
+    "Optimism",
+    "Cardano",
+    "Bitcoin"
+   ],
+   "watchlist": false,
+   "age_days": 259,
+   "change_7d": -8.5461,
+   "has_token": false
+  },
+  {
+   "slug": "function-fbtc",
+   "name": "Function FBTC",
+   "rank": 69,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Bitcoin through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the bridge directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 10.0% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Bitcoin."
+   ],
+   "tvl_usd": 567461183,
+   "multiple": 0.326,
+   "category": "Bridge",
+   "chains": [
+    "Bitcoin"
+   ],
+   "watchlist": false,
+   "age_days": 831,
+   "change_7d": -10.046,
+   "has_token": false
+  },
+  {
+   "slug": "coinbase-wrapped-staked-eth",
+   "name": "Coinbase Wrapped Staked ETH",
+   "rank": 70,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the liquidity layer directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 13.8% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum."
+   ],
+   "tvl_usd": 383245462,
+   "multiple": 0.474,
+   "category": "Liquid Staking",
+   "chains": [
+    "Ethereum"
+   ],
+   "watchlist": false,
+   "age_days": 1482,
+   "change_7d": -13.7591,
+   "has_token": false
+  },
+  {
+   "slug": "osl-exchange",
+   "name": "OSL Exchange",
+   "rank": 71,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Bitcoin, Ethereum, Solana and 17 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use cex directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 10.9% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Bitcoin, Ethereum, Solana."
+   ],
+   "tvl_usd": 603794495,
+   "multiple": 0.244,
+   "category": "CEX",
+   "chains": [
+    "Bitcoin",
+    "Ethereum",
+    "Solana",
+    "Tron",
+    "Binance",
+    "Ripple",
+    "Polygon",
+    "Avalanche",
+    "Litecoin",
+    "Hyperliquid L1",
+    "Injective",
+    "Doge",
+    "Scroll",
+    "Sei",
+    "Sui",
+    "TON",
+    "Stellar",
+    "Cardano",
+    "Plasma",
+    "Base"
+   ],
+   "watchlist": false,
+   "age_days": 305,
+   "change_7d": -10.856,
+   "has_token": false
+  },
+  {
+   "slug": "indodax",
+   "name": "Indodax",
+   "rank": 72,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Bitcoin, Ethereum, Solana and 14 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use cex directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Bitcoin, Ethereum, Solana."
+   ],
+   "tvl_usd": 440186252,
+   "multiple": 0.302,
+   "category": "CEX",
+   "chains": [
+    "Bitcoin",
+    "Ethereum",
+    "Solana",
+    "Binance",
+    "Tron",
+    "Optimism",
+    "Cardano",
+    "Polygon",
+    "Stellar",
+    "Base",
+    "Arbitrum",
+    "Litecoin",
+    "Avalanche",
+    "Algorand",
+    "Sui",
+    "Linea",
+    "EOS"
+   ],
+   "watchlist": false,
+   "age_days": 486,
+   "change_7d": -7.5444,
+   "has_token": false
+  },
+  {
+   "slug": "cian-yield-layer",
+   "name": "CIAN Yield Layer",
+   "rank": 73,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum, Mantle, Arbitrum and 4 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the yield vaults directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum, Mantle, Arbitrum."
+   ],
+   "tvl_usd": 280281384,
+   "multiple": 0.398,
+   "category": "Yield Aggregator",
+   "chains": [
+    "Ethereum",
+    "Mantle",
+    "Arbitrum",
+    "Optimism",
+    "Base",
+    "Binance",
+    "Scroll"
+   ],
+   "watchlist": false,
+   "age_days": 726,
+   "change_7d": 4.6717,
+   "has_token": false
+  },
+  {
+   "slug": "bitunix",
+   "name": "Bitunix",
+   "rank": 74,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum, Bitcoin, Tron and 11 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use cex directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum, Bitcoin, Tron."
+   ],
+   "tvl_usd": 262067854,
+   "multiple": 0.4,
+   "category": "CEX",
+   "chains": [
+    "Ethereum",
+    "Bitcoin",
+    "Tron",
+    "Ripple",
+    "Binance",
+    "Arbitrum",
+    "Solana",
+    "Optimism",
+    "Avalanche",
+    "Base",
+    "TON",
+    "Polygon",
+    "Cardano",
+    "Litecoin"
+   ],
+   "watchlist": false,
+   "age_days": 809,
+   "change_7d": -6.8977,
+   "has_token": false
+  },
+  {
+   "slug": "robinhood-chain-bridge",
+   "name": "Robinhood Chain Bridge",
+   "rank": 75,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the bridge directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 12.3% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum."
+   ],
+   "tvl_usd": 499624376,
+   "multiple": 0.156,
+   "category": "Canonical Bridge",
+   "chains": [
+    "Ethereum"
+   ],
+   "watchlist": false,
+   "age_days": 131,
+   "change_7d": -12.2692,
+   "has_token": false
+  },
+  {
+   "slug": "bitvavo",
+   "name": "Bitvavo",
+   "rank": 76,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Bitcoin, Ethereum, Hyperliquid L1 and 9 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use cex directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Bitcoin, Ethereum, Hyperliquid L1."
+   ],
+   "tvl_usd": 326551262,
+   "multiple": 0.238,
+   "category": "CEX",
+   "chains": [
+    "Bitcoin",
+    "Ethereum",
+    "Hyperliquid L1",
+    "Base",
+    "Solana",
+    "Arbitrum",
+    "Plasma",
+    "Optimism",
+    "Linea",
+    "zkSync Era",
+    "Binance",
+    "Sonic"
+   ],
+   "watchlist": false,
+   "age_days": 234,
+   "change_7d": 2.1411,
+   "has_token": false
+  },
+  {
+   "slug": "bitfi-basis",
+   "name": "BitFi Basis",
+   "rank": 77,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Binance, Ethereum, Base and 4 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use basis trading directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 10.3% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Binance, Ethereum, Base."
+   ],
+   "tvl_usd": 214934379,
+   "multiple": 0.343,
+   "category": "Basis Trading",
+   "chains": [
+    "Binance",
+    "Ethereum",
+    "Base",
+    "Pharos",
+    "Hemi",
+    "Bitlayer",
+    "CORE"
+   ],
+   "watchlist": false,
+   "age_days": 638,
+   "change_7d": -10.2604,
+   "has_token": false
+  },
+  {
+   "slug": "tonstakers-lsd",
+   "name": "Tonstakers LSD",
+   "rank": 78,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to TON through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the liquidity layer directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on TON."
+   ],
+   "tvl_usd": 162237575,
+   "multiple": 0.421,
+   "category": "Liquid Staking",
+   "chains": [
+    "TON"
+   ],
+   "watchlist": false,
+   "age_days": 1150,
+   "change_7d": -1.9198,
+   "has_token": false
+  },
+  {
+   "slug": "defi-saver-asset-management",
+   "name": "Defi Saver Asset Management",
+   "rank": 79,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum, Arbitrum, Optimism and 1 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use cdp manager directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 19.6% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum, Arbitrum, Optimism."
+   ],
+   "tvl_usd": 276366296,
+   "multiple": 0.238,
+   "category": "CDP Manager",
+   "chains": [
+    "Ethereum",
+    "Arbitrum",
+    "Optimism",
+    "Base"
+   ],
+   "watchlist": false,
+   "age_days": null,
+   "change_7d": -19.5797,
+   "has_token": false
+  },
+  {
+   "slug": "rocketswap-anubis-v2",
+   "name": "RocketSwap Anubis V2",
+   "rank": 80,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Anubis through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the DEX directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Anubis."
+   ],
+   "tvl_usd": 350253227,
+   "multiple": 0.17,
+   "category": "Dexs",
+   "chains": [
+    "Anubis"
+   ],
+   "watchlist": false,
+   "age_days": 137,
+   "change_7d": 3.7748,
+   "has_token": false
+  },
+  {
+   "slug": "nexus-btc",
+   "name": "Nexus BTC",
+   "rank": 81,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Bitcoin through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the bridge directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 33.4% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Bitcoin."
+   ],
+   "tvl_usd": 226481013,
+   "multiple": 0.261,
+   "category": "Bridge",
+   "chains": [
+    "Bitcoin"
+   ],
+   "watchlist": false,
+   "age_days": 711,
+   "change_7d": -33.3678,
+   "has_token": false
+  },
+  {
+   "slug": "mellow-core",
+   "name": "Mellow Core",
+   "rank": 82,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum, Robinhood Chain, RSK and 2 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use onchain capital allocator directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum, Robinhood Chain, RSK."
+   ],
+   "tvl_usd": 232572763,
+   "multiple": 0.242,
+   "category": "Onchain Capital Allocator",
+   "chains": [
+    "Ethereum",
+    "Robinhood Chain",
+    "RSK",
+    "Mezo",
+    "Monad"
+   ],
+   "watchlist": false,
+   "age_days": 290,
+   "change_7d": -8.5335,
+   "has_token": false
+  },
+  {
+   "slug": "jpool",
+   "name": "JPool",
+   "rank": 83,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Solana through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the liquidity layer directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 11.5% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Solana."
+   ],
+   "tvl_usd": 99134763,
+   "multiple": 0.551,
+   "category": "Liquid Staking",
+   "chains": [
+    "Solana"
+   ],
+   "watchlist": false,
+   "age_days": 1778,
+   "change_7d": -11.5036,
+   "has_token": false
+  },
+  {
+   "slug": "world-chain-bridge",
+   "name": "World Chain Bridge",
+   "rank": 84,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the bridge directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 15.4% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum."
+   ],
+   "tvl_usd": 261654428,
+   "multiple": 0.208,
+   "category": "Canonical Bridge",
+   "chains": [
+    "Ethereum"
+   ],
+   "watchlist": false,
+   "age_days": null,
+   "change_7d": -15.4231,
+   "has_token": false
+  },
+  {
+   "slug": "figure-markets-prime",
+   "name": "Figure Markets Prime",
+   "rank": 85,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Provenance through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the lending market directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL grew 18.0% over the last 7 days, so deposit while incentives are still early; expect yields to compress as TVL climbs, so review the position weekly.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Provenance."
+   ],
+   "tvl_usd": 190506995,
+   "multiple": 0.276,
+   "category": "Lending",
+   "chains": [
+    "Provenance"
+   ],
+   "watchlist": false,
+   "age_days": 474,
+   "change_7d": 18.0338,
+   "has_token": false
+  },
+  {
+   "slug": "aera-v3",
+   "name": "Aera V3",
+   "rank": 86,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Base, Morph, Ethereum and 2 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use onchain capital allocator directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Base, Morph, Ethereum."
+   ],
+   "tvl_usd": 164751329,
+   "multiple": 0.311,
+   "category": "Onchain Capital Allocator",
+   "chains": [
+    "Base",
+    "Morph",
+    "Ethereum",
+    "Arbitrum",
+    "Optimism"
+   ],
+   "watchlist": false,
+   "age_days": 499,
+   "change_7d": -4.3704,
+   "has_token": false
+  },
+  {
+   "slug": "gtbtc",
+   "name": "GTBTC",
+   "rank": 87,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Bitcoin through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use restaked btc directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 10.6% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Bitcoin."
+   ],
+   "tvl_usd": 235254688,
+   "multiple": 0.214,
+   "category": "Restaked BTC",
+   "chains": [
+    "Bitcoin"
+   ],
+   "watchlist": false,
+   "age_days": 366,
+   "change_7d": -10.5689,
+   "has_token": false
+  },
+  {
+   "slug": "stacks-sbtc",
+   "name": "Stacks sBTC",
+   "rank": 88,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Bitcoin through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the bridge directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 10.6% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Bitcoin."
+   ],
+   "tvl_usd": 168592297,
+   "multiple": 0.292,
+   "category": "Bridge",
+   "chains": [
+    "Bitcoin"
+   ],
+   "watchlist": false,
+   "age_days": 694,
+   "change_7d": -10.6406,
+   "has_token": false
+  },
+  {
+   "slug": "forward-industries-sol",
+   "name": "Forward Industries SOL",
+   "rank": 89,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Solana through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the liquidity layer directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL grew 10.2% over the last 7 days, so deposit while incentives are still early; expect yields to compress as TVL climbs, so review the position weekly.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Solana."
+   ],
+   "tvl_usd": 312905588,
+   "multiple": 0.151,
+   "category": "Liquid Staking",
+   "chains": [
+    "Solana"
+   ],
+   "watchlist": false,
+   "age_days": 45,
+   "change_7d": 10.2453,
+   "has_token": false
+  },
+  {
+   "slug": "dfdv-staked-sol",
+   "name": "DFDV Staked SOL",
+   "rank": 90,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Solana through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the liquidity layer directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 11.1% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Solana."
+   ],
+   "tvl_usd": 170420388,
+   "multiple": 0.24,
+   "category": "Liquid Staking",
+   "chains": [
+    "Solana"
+   ],
+   "watchlist": false,
+   "age_days": 478,
+   "change_7d": -11.1324,
+   "has_token": false
+  },
+  {
+   "slug": "linea-bridge",
+   "name": "Linea Bridge",
+   "rank": 91,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the bridge directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 10.1% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum."
+   ],
+   "tvl_usd": 190678840,
+   "multiple": 0.214,
+   "category": "Canonical Bridge",
+   "chains": [
+    "Ethereum"
+   ],
+   "watchlist": false,
+   "age_days": null,
+   "change_7d": -10.1452,
+   "has_token": false
+  },
+  {
+   "slug": "exsat-staking-btc",
+   "name": "exSat Staking BTC",
+   "rank": 92,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Bitcoin through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the bridge directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 22.5% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Bitcoin."
+   ],
+   "tvl_usd": 143045410,
+   "multiple": 0.284,
+   "category": "Bridge",
+   "chains": [
+    "Bitcoin"
+   ],
+   "watchlist": false,
+   "age_days": 740,
+   "change_7d": -22.5085,
+   "has_token": false
+  },
+  {
+   "slug": "pionex",
+   "name": "Pionex",
+   "rank": 93,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Bitcoin, Ethereum, Binance and 5 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use cex directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 12.4% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Bitcoin, Ethereum, Binance."
+   ],
+   "tvl_usd": 104484412,
+   "multiple": 0.385,
+   "category": "CEX",
+   "chains": [
+    "Bitcoin",
+    "Ethereum",
+    "Binance",
+    "Solana",
+    "Tron",
+    "Arbitrum",
+    "Avalanche",
+    "Optimism"
+   ],
+   "watchlist": false,
+   "age_days": 796,
+   "change_7d": -12.4072,
+   "has_token": false
+  },
+  {
+   "slug": "sthype",
+   "name": "stHYPE",
+   "rank": 94,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Hyperliquid L1 through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the liquidity layer directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Hyperliquid L1."
+   ],
+   "tvl_usd": 162909230,
+   "multiple": 0.243,
+   "category": "Liquid Staking",
+   "chains": [
+    "Hyperliquid L1"
+   ],
+   "watchlist": false,
+   "age_days": 481,
+   "change_7d": -9.4552,
+   "has_token": false
+  },
+  {
+   "slug": "coindcx",
+   "name": "CoinDCX",
+   "rank": 95,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Bitcoin, Ethereum, Ripple and 10 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use cex directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 11.9% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Bitcoin, Ethereum, Ripple."
+   ],
+   "tvl_usd": 144889104,
+   "multiple": 0.26,
+   "category": "CEX",
+   "chains": [
+    "Bitcoin",
+    "Ethereum",
+    "Ripple",
+    "Solana",
+    "Cardano",
+    "Binance",
+    "Tron",
+    "Litecoin",
+    "Avalanche",
+    "Arbitrum",
+    "Polygon",
+    "Optimism",
+    "Fantom"
+   ],
+   "watchlist": false,
+   "age_days": null,
+   "change_7d": -11.9137,
+   "has_token": false
+  },
+  {
+   "slug": "ourbit",
+   "name": "Ourbit",
+   "rank": 96,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Bitcoin, Solana, Ethereum and 5 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use cex directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Bitcoin, Solana, Ethereum."
+   ],
+   "tvl_usd": 98527523,
+   "multiple": 0.38,
+   "category": "CEX",
+   "chains": [
+    "Bitcoin",
+    "Solana",
+    "Ethereum",
+    "Binance",
+    "Tron",
+    "Arbitrum",
+    "Avalanche",
+    "Optimism"
+   ],
+   "watchlist": false,
+   "age_days": 733,
+   "change_7d": -5.39,
+   "has_token": false
+  },
+  {
+   "slug": "fassets",
+   "name": "FAssets",
+   "rank": 97,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ripple and Flare through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the bridge directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 12.6% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ripple."
+   ],
+   "tvl_usd": 156600598,
+   "multiple": 0.236,
+   "category": "Bridge",
+   "chains": [
+    "Ripple",
+    "Flare"
+   ],
+   "watchlist": false,
+   "age_days": 415,
+   "change_7d": -12.5566,
+   "has_token": false
+  },
+  {
+   "slug": "bitrue",
+   "name": "Bitrue",
+   "rank": 98,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ripple, Ethereum, Tron and 18 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use cex directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 21.5% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ripple, Ethereum, Tron."
+   ],
+   "tvl_usd": 104131385,
+   "multiple": 0.325,
+   "category": "CEX",
+   "chains": [
+    "Ripple",
+    "Ethereum",
+    "Tron",
+    "Solana",
+    "Binance",
+    "Flare",
+    "Bitcoin",
+    "Polygon",
+    "VeChain",
+    "XDC",
+    "Mantle",
+    "Polkadot",
+    "Linea",
+    "Cosmos",
+    "Hedera",
+    "Cardano",
+    "zkSync Era",
+    "Taiko",
+    "Scroll",
+    "CORE",
+    "Sui"
+   ],
+   "watchlist": false,
+   "age_days": 647,
+   "change_7d": -21.5467,
+   "has_token": false
+  },
+  {
+   "slug": "figure-markets-exchange",
+   "name": "Figure Markets Exchange",
+   "rank": 99,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Provenance through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use otc marketplace directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Provenance."
+   ],
+   "tvl_usd": 131265792,
+   "multiple": 0.256,
+   "category": "OTC Marketplace",
+   "chains": [
+    "Provenance"
+   ],
+   "watchlist": false,
+   "age_days": 474,
+   "change_7d": 2.284,
+   "has_token": false
+  },
+  {
+   "slug": "bybit-staked-sol",
+   "name": "Bybit Staked SOL",
+   "rank": 100,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Solana through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the liquidity layer directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 16.6% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Solana."
+   ],
+   "tvl_usd": 110201674,
+   "multiple": 0.303,
+   "category": "Liquid Staking",
+   "chains": [
+    "Solana"
+   ],
+   "watchlist": false,
+   "age_days": 780,
+   "change_7d": -16.561,
+   "has_token": false
+  },
+  {
+   "slug": "phantom-sol",
+   "name": "Phantom SOL",
+   "rank": 101,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Solana through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the liquidity layer directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 13.2% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Solana."
+   ],
+   "tvl_usd": 127520855,
+   "multiple": 0.253,
+   "category": "Liquid Staking",
+   "chains": [
+    "Solana"
+   ],
+   "watchlist": false,
+   "age_days": 544,
+   "change_7d": -13.1781,
+   "has_token": false
+  },
+  {
+   "slug": "extended-perps",
+   "name": "Extended Perps",
+   "rank": 102,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Arc and Ethereum and Starknet through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the perp venue directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Arc."
+   ],
+   "tvl_usd": 96412875,
+   "multiple": 0.313,
+   "category": "Derivatives",
+   "chains": [
+    "Arc",
+    "Ethereum",
+    "Starknet"
+   ],
+   "watchlist": false,
+   "age_days": 613,
+   "change_7d": -4.8674,
+   "has_token": false
+  },
+  {
+   "slug": "blofin",
+   "name": "BloFin",
+   "rank": 103,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum, Bitcoin, Binance and 36 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use cex directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum, Bitcoin, Binance."
+   ],
+   "tvl_usd": 72067498,
+   "multiple": 0.397,
+   "category": "CEX",
+   "chains": [
+    "Ethereum",
+    "Bitcoin",
+    "Binance",
+    "Solana",
+    "Ripple",
+    "Tron",
+    "Base",
+    "Arbitrum",
+    "Sui",
+    "Polygon",
+    "Avalanche",
+    "Aptos",
+    "Optimism",
+    "Hyperliquid L1",
+    "TON",
+    "Doge",
+    "Plasma",
+    "Litecoin",
+    "Stellar",
+    "Cardano",
+    "Bittensor",
+    "Algorand",
+    "Klaytn",
+    "Zcash",
+    "ICP",
+    "Sonic",
+    "Monad",
+    "Celestia",
+    "Arc",
+    "Robinhood Chain",
+    "Polkadot",
+    "Thorchain",
+    "Sei",
+    "Cosmos",
+    "Plume Mainnet",
+    "Dash",
+    "Mantle",
+    "Linea",
+    "Berachain"
+   ],
+   "watchlist": false,
+   "age_days": 810,
+   "change_7d": -8.5187,
+   "has_token": false
+  },
+  {
+   "slug": "helius-staked-sol",
+   "name": "Helius Staked SOL",
+   "rank": 104,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Solana through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the liquidity layer directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Solana."
+   ],
+   "tvl_usd": 84499668,
+   "multiple": 0.336,
+   "category": "Liquid Staking",
+   "chains": [
+    "Solana"
+   ],
+   "watchlist": false,
+   "age_days": 820,
+   "change_7d": -2.9895,
+   "has_token": false
+  },
+  {
+   "slug": "stackingdao",
+   "name": "StackingDAO",
+   "rank": 105,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Stacks through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the liquidity layer directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Stacks."
+   ],
+   "tvl_usd": 68128093,
+   "multiple": 0.384,
+   "category": "Liquid Staking",
+   "chains": [
+    "Stacks"
+   ],
+   "watchlist": false,
+   "age_days": 1061,
+   "change_7d": -8.9716,
+   "has_token": false
+  },
+  {
+   "slug": "ipor-fusion",
+   "name": "IPOR Fusion",
+   "rank": 106,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Base, Ethereum, Arbitrum and 9 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use onchain capital allocator directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 13.6% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Base, Ethereum, Arbitrum."
+   ],
+   "tvl_usd": 68250116,
+   "multiple": 0.382,
+   "category": "Onchain Capital Allocator",
+   "chains": [
+    "Base",
+    "Ethereum",
+    "Arbitrum",
+    "Katana",
+    "Unichain",
+    "Avalanche",
+    "Plasma",
+    "Hyperliquid L1",
+    "Monad",
+    "Ink",
+    "Robinhood Chain",
+    "Flare"
+   ],
+   "watchlist": false,
+   "age_days": 792,
+   "change_7d": -13.5702,
+   "has_token": false
+  },
+  {
+   "slug": "valr",
+   "name": "VALR",
+   "rank": 107,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum, Ripple, Solana and 4 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use cex directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum, Ripple, Solana."
+   ],
+   "tvl_usd": 85706223,
+   "multiple": 0.286,
+   "category": "CEX",
+   "chains": [
+    "Ethereum",
+    "Ripple",
+    "Solana",
+    "Tron",
+    "Avalanche",
+    "Binance",
+    "Bitcoin"
+   ],
+   "watchlist": false,
+   "age_days": 411,
+   "change_7d": -2.9956,
+   "has_token": false
+  },
+  {
+   "slug": "avant-avusd",
+   "name": "Avant avUSD",
+   "rank": 108,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Avalanche through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use onchain capital allocator directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 14.0% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Avalanche."
+   ],
+   "tvl_usd": 94636180,
+   "multiple": 0.251,
+   "category": "Onchain Capital Allocator",
+   "chains": [
+    "Avalanche"
+   ],
+   "watchlist": false,
+   "age_days": 541,
+   "change_7d": -13.9521,
+   "has_token": false
+  },
+  {
+   "slug": "toobit",
+   "name": "Toobit",
+   "rank": 109,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum and Bitcoin and Binance through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use cex directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 11.9% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum."
+   ],
+   "tvl_usd": 60844288,
+   "multiple": 0.361,
+   "category": "CEX",
+   "chains": [
+    "Ethereum",
+    "Bitcoin",
+    "Binance"
+   ],
+   "watchlist": false,
+   "age_days": 836,
+   "change_7d": -11.9432,
+   "has_token": false
+  },
+  {
+   "slug": "bitget-bgbtc",
+   "name": "Bitget bgBTC",
+   "rank": 110,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Bitcoin through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the bridge directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 10.5% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Bitcoin."
+   ],
+   "tvl_usd": 96457044,
+   "multiple": 0.223,
+   "category": "Bridge",
+   "chains": [
+    "Bitcoin"
+   ],
+   "watchlist": false,
+   "age_days": 403,
+   "change_7d": -10.4708,
+   "has_token": false
+  },
+  {
+   "slug": "solvbtc-lsts",
+   "name": "SolvBTC LSTs",
+   "rank": 111,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum and Bitcoin through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use restaked btc directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 10.4% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum."
+   ],
+   "tvl_usd": 64174362,
+   "multiple": 0.328,
+   "category": "Restaked BTC",
+   "chains": [
+    "Ethereum",
+    "Bitcoin"
+   ],
+   "watchlist": false,
+   "age_days": 766,
+   "change_7d": -10.4033,
+   "has_token": false
+  },
+  {
+   "slug": "flux-finance",
+   "name": "Flux Finance",
+   "rank": 112,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the lending market directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum."
+   ],
+   "tvl_usd": 43614505,
+   "multiple": 0.48,
+   "category": "Lending",
+   "chains": [
+    "Ethereum"
+   ],
+   "watchlist": false,
+   "age_days": 1368,
+   "change_7d": -0.0568,
+   "has_token": false
+  },
+  {
+   "slug": "theo-network-thusd",
+   "name": "Theo Network thUSD",
+   "rank": 113,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use rwa directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum."
+   ],
+   "tvl_usd": 138588449,
+   "multiple": 0.149,
+   "category": "RWA",
+   "chains": [
+    "Ethereum"
+   ],
+   "watchlist": false,
+   "age_days": 65,
+   "change_7d": 0.0059,
+   "has_token": false
+  },
+  {
+   "slug": "zksync-era-txbridge",
+   "name": "zkSync Era txBridge",
+   "rank": 114,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the bridge directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 10.6% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum."
+   ],
+   "tvl_usd": 94016527,
+   "multiple": 0.213,
+   "category": "Canonical Bridge",
+   "chains": [
+    "Ethereum"
+   ],
+   "watchlist": false,
+   "age_days": null,
+   "change_7d": -10.5793,
+   "has_token": false
+  },
+  {
+   "slug": "solv-strategies",
+   "name": "Solv Strategies",
+   "rank": 115,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Binance, Avalanche, Ethereum and 2 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use onchain capital allocator directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Binance, Avalanche, Ethereum."
+   ],
+   "tvl_usd": 56603770,
+   "multiple": 0.328,
+   "category": "Onchain Capital Allocator",
+   "chains": [
+    "Binance",
+    "Avalanche",
+    "Ethereum",
+    "Berachain",
+    "BOB"
+   ],
+   "watchlist": false,
+   "age_days": 557,
+   "change_7d": -5.0448,
+   "has_token": false
+  },
+  {
+   "slug": "arrakis-modular",
+   "name": "Arrakis Modular",
+   "rank": 116,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum, Base, Arbitrum and 3 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the liquidity layer directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum, Base, Arbitrum."
+   ],
+   "tvl_usd": 48488073,
+   "multiple": 0.377,
+   "category": "Liquidity Manager",
+   "chains": [
+    "Ethereum",
+    "Base",
+    "Arbitrum",
+    "Plasma",
+    "Robinhood Chain",
+    "Binance"
+   ],
+   "watchlist": false,
+   "age_days": 752,
+   "change_7d": -9.91,
+   "has_token": false
+  },
+  {
+   "slug": "rsk-bridge",
+   "name": "RSK Bridge",
+   "rank": 117,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Bitcoin and Ethereum and RSK through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the bridge directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 11.7% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Bitcoin."
+   ],
+   "tvl_usd": 76857455,
+   "multiple": 0.236,
+   "category": "Canonical Bridge",
+   "chains": [
+    "Bitcoin",
+    "Ethereum",
+    "RSK"
+   ],
+   "watchlist": false,
+   "age_days": null,
+   "change_7d": -11.732,
+   "has_token": false
+  },
+  {
+   "slug": "aera-v2",
+   "name": "Aera V2",
+   "rank": 118,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum, Base, Polygon and 1 more through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use onchain capital allocator directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "Keep a standing position near $200 to $500 and top it up monthly; a flat TVL means points, if any are kept, usually reward consistent users over churn.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum, Base, Polygon."
+   ],
+   "tvl_usd": 40478203,
+   "multiple": 0.424,
+   "category": "Onchain Capital Allocator",
+   "chains": [
+    "Ethereum",
+    "Base",
+    "Polygon",
+    "Arbitrum"
+   ],
+   "watchlist": false,
+   "age_days": 970,
+   "change_7d": -8.7102,
+   "has_token": false
+  },
+  {
+   "slug": "loopscale-lending",
+   "name": "Loopscale Lending",
+   "rank": 119,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Solana through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use the lending market directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 14.1% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Solana."
+   ],
+   "tvl_usd": 70960213,
+   "multiple": 0.237,
+   "category": "Lending",
+   "chains": [
+    "Solana"
+   ],
+   "watchlist": false,
+   "age_days": 480,
+   "change_7d": -14.1058,
+   "has_token": false
+  },
+  {
+   "slug": "zircuit-staking",
+   "name": "Zircuit Staking",
+   "rank": 120,
+   "implied_value_usd": 9053194,
+   "farm_steps": [
+    "Bridge about $200 of a blue-chip asset to Ethereum and Zircuit through the official route; expect roughly $5 to $20 of gas and 5 to 20 minutes of waiting.",
+    "Use farm directly with the bridged funds for a few weeks so a wallet-level usage record exists before any points or airdrop season; budget about 30 minutes to set up and a few transactions a week.",
+    "TVL fell 17.1% over the last 7 days; size the position smaller and watch whether the outflow reverses over two more weeks before adding.",
+    "This one sits below the watchlist floor today; re-check its TVL and token record monthly, since a protocol that crosses the floor with no token is exactly the early catch.",
+    "Before a token appears, decide an exit rule: sell into the first week of liquidity or hold a quarter of the claim; either way plan the claim transaction for under $30 of gas on Ethereum."
+   ],
+   "tvl_usd": 44375067,
+   "multiple": 0.37,
+   "category": "Farm",
+   "chains": [
+    "Ethereum",
+    "Zircuit"
+   ],
+   "watchlist": false,
+   "age_days": 985,
+   "change_7d": -17.0525,
+   "has_token": false
+  }
+ ]
+}
